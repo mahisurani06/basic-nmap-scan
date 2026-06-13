@@ -44,3 +44,12 @@ Successfully performed network scanning using Nmap and identified open ports and
 - Learned how to use Nmap
 - Understood open ports and services
 - Learned basic network reconnaissance
+
+##  Author
+
+Mahi Surani
+
+GitHub: https://github.com/mahisurani06
+
+LinkedIn: https://www.linkedin.com/in/mahi-surani-9bab5333b/
+
