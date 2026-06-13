@@ -37,6 +37,12 @@ nmap -A 192.168.1.10
 | 139 | netbios-ssn | Windows File Sharing |
 | 445 | microsoft-ds | SMB Service |
 
+## Demo Video
+
+🎥 Watch the demo video here:
+
+[Click to View Demo Video](https://github.com/mahisurani06/OIBSIP_basic-nmap-scan/blob/main/demo.mp4)
+
 ## Conclusion
 Successfully performed network scanning using Nmap and identified open ports and running services on the target machine.
 
